@@ -1,0 +1,15 @@
+platform/
+videos/
+*.tar
+*.pth
+*.pt
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.env
+.venv/
+__pycache__/
+*.py[cod]
+outputs/
